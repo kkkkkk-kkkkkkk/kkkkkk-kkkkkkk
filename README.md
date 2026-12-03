@@ -42,6 +42,6 @@ evidence.
 Small, fixed-scope jobs preferred: a pilot on one of your real files, then we
 decide. English and Chinese. Time zone UTC+8.
 
+- PeoplePerHour: [Tea Tea — Python data scraping & data entry](https://www.peopleperhour.com/freelancer/tea-tea-python-data-scraping-data-entry-zxnnawxj)
 - Freelancer: [@TEATEA2026](https://www.freelancer.com/u/TEATEA2026)
-- Fiverr: [@teatea616](https://www.fiverr.com/teatea616)
 - Email: yjtjx88@gmail.com
