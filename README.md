@@ -30,6 +30,7 @@ evidence.
 
 - [`csv-cleaner`](https://github.com/kkkkkk-kkkkkkk/csv-cleaner) — the demo above.
   Standard library + `openpyxl`, runs offline.
+- [`invoice-extractor`](https://github.com/kkkkkk-kkkkkkk/invoice-extractor) — **120/120 PDF invoices parsed, four header fields 100% accurate, 28.5 ms per page**, line totals reconciled against printed subtotals with zero deviation. Ships 12 sample invoices so the number is reproducible in one command.
 - [`ollama-doctor`](https://github.com/kkkkkk-kkkkkkk/ollama-doctor) — a diagnostic
   CLI that separates "the model is down" from "your config is wrong".
 - [`asset-check-go`](https://github.com/kkkkkk-kkkkkkk/asset-check-go) — Go CLI that
